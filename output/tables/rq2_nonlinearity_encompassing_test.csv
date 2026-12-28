@@ -1,0 +1,2 @@
+test,wald_statistic,df,p_value,linear_term_coef,linear_term_p
+"quintile dummies jointly zero, beyond linear pct_nonwhite term",22.146966896512346,4,0.00018736127539428532,0.41205710944616547,1.0787744674992912e-08

@@ -1,0 +1,15 @@
+Variable,N,Mean,SD,Min,Median,Max,Unit / Note
+default,1265210,0.19529564262059262,0.39642827700213706,0.0,0.0,1.0,"0/1, 1=Charged Off (raw column: loan_status recoded)"
+credit_score_proxy,1265210,698.115676448969,31.657004576064143,627.0,692.0,847.5,"FICO points, ~300-850 scale (raw: (fico_range_low+fico_range_high)/2)"
+dti,1265210,18.085559582994126,8.57137755987854,0.0,17.52,99.92,"percentage points, i.e. 18.5 means 18.5% (raw column: dti, LendingClub native scale)"
+annual_inc,1265210,77899.52327955043,71027.6417742179,600.0,65000.0,10999200.0,US dollars/year (raw column: annual_inc)
+revol_util,1265210,52.05157084594652,24.48076055069294,0.0,52.5,892.3,"percentage points, i.e. 52.1 means 52.1% (raw column: revol_util); contains known raw-data outliers >100"
+term_months,1265210,41.91565352787284,10.34315293142711,36.0,36.0,60.0,"months, effectively discrete {36, 60} (raw column: term, regex-parsed)"
+emp_length_years,1265210,5.966272792658926,3.6908526722858825,0.0,6.0,10.0,"years, {0,...,10}, 10 = '10+ years' top-coded, 0 = '<1 year' (raw column: emp_length, parsed)"
+int_rate,1265210,13.232128263292259,4.768748494178698,5.31,12.74,30.99,"percentage points, i.e. 13.99 means 13.99% (raw column: int_rate). NOT a regressor in the H2 model itself -- reported for descriptive context only."
+pct_nonwhite,1265210,0.40199821570851363,0.21425043309111547,0.015593874501992035,0.3841743528399492,0.9962165373499681,"share in [0,1] (zip3 x vintage, ACS5 B03002, population-weighted)"
+median_hh_income,1265210,62249.872566177306,16802.380981625072,18835.604864568646,58472.176849045565,199777.77185017025,"US dollars (zip3 x vintage, ACS5 B19013, population-weighted; Census '-666666666 not computed' sentinel treated as missing)"
+poverty_rate,1265210,0.14574989170339137,0.05274250694932656,0.035019973368841543,0.13974446725986767,0.47803493536151753,"share in [0,1] (zip3 x vintage, ACS5 B17001)"
+unemployment_rate,1265210,0.0815521009178066,0.024106689836040238,0.0,0.07858068697342839,0.2506808543995711,"share in [0,1] (zip3 x vintage, ACS5 B23025)"
+edu_bachelors_plus,1265210,0.31334878444166403,0.10162404346180591,0.05471465410920507,0.30066340393424507,0.8737669140113488,"share in [0,1], population 25+ (zip3 x vintage, ACS5 B15003)"
+homeownership_rate,1265210,0.6306995012659545,0.12163476234005607,0.0,0.6534328774769746,0.8889073397542345,"share in [0,1] (zip3 x vintage, ACS5 B25003)"

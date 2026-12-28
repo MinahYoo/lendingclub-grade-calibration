@@ -1,0 +1,3 @@
+spec,n,coef_pct_nonwhite,std_err,p_value
+additive: state FE + year FE + sub_grade FE,300000,0.2484107868265351,0.041625328235641974,2.4050385653018973e-09
+interaction: state x year FE + sub_grade FE,300000,0.248971762254091,0.041996774504693524,3.059855810977499e-09

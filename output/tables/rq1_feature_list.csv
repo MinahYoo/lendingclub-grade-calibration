@@ -1,0 +1,6 @@
+feature,used_in
+amount,stage1 RandomForest (financial_only / financial_plus_race)
+credit_score_proxy,stage1 RandomForest (financial_only / financial_plus_race)
+dti,stage1 RandomForest (financial_only / financial_plus_race)
+emp_length_years,stage1 RandomForest (financial_only / financial_plus_race)
+pct_nonwhite,stage1 RandomForest (financial_only / financial_plus_race)

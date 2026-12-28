@@ -1,0 +1,6 @@
+quantity,value,note
+"coefficient (log-odds, full 0->1 range)",0.1934181771643239,
+odds ratio (full 0->1 range),1.21339009947086,
+AME per 1-unit (0->100%) change in pct_nonwhite,0.02758069430650934,se=0.00507
+AME for a 10 percentage-point increase in pct_nonwhite,0.0027580694306509343,probability-point change in default risk
+AME for an IQR increase in pct_nonwhite,0.009346758283099351,IQR=0.3389

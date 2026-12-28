@@ -1,0 +1,5 @@
+measure,split,n,coef_pct_nonwhite,std_err,p_value
+within_zip3_race_var,low internal race variance (more homogeneous),632801,0.20109232450039316,0.05255423283455116,0.00013004291291709112
+within_zip3_race_var,high internal race variance (more heterogeneous),632409,0.20240894798756637,0.058214141690241535,0.0005071105351562374
+herfindahl_pop_concentration,low concentration (population spread across many ZCTAs),632619,0.20813039733794575,0.05868049875111922,0.0003898798556918828
+herfindahl_pop_concentration,high concentration (population concentrated in few ZCTAs),632591,0.1837972368263489,0.03909825235791785,2.5900883294433725e-06

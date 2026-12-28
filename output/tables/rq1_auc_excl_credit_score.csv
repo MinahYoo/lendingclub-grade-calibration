@@ -1,0 +1,4 @@
+model,auc
+financial_only (all 4 vars),0.9800230188340758
+"financial_only, excl. credit_score_proxy",0.9569511329056967
+credit_score_proxy alone,0.9152345939929261

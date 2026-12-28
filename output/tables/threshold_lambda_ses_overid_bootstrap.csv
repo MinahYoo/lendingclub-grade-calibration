@@ -1,0 +1,2 @@
+sse_observed,n_boot_ok,n_boot_fail,boot_sse_mean,boot_sse_p95,overid_test_p_value,df_overidentifying_restrictions
+101.37023746658495,1763,237,2.3282999848120287,7.006110858347889,0.0,2

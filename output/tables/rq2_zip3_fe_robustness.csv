@@ -1,0 +1,2 @@
+spec,n,coef_pct_nonwhite,std_err,p_value
+"zip3 FE + year FE (within-zip3), zip3-clustered SE, n=300K subsample",300000,-0.2314094161499971,1.4821700064457548,0.8759315020500781

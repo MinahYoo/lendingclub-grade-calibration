@@ -1,0 +1,5 @@
+spec,groups,n_moments,n_params,overidentified,key_result,p_value,identification_status
+0. Baseline,tercile (3),6,6,False,t_high-t_low mean=-0.0023,0.05,"exactly identified (2 moments/2 unknowns per group, lambda fixed & shared, not estimated)"
+1a. Year-stratified + meta-analysis,tercile x year (up to 7 strata),6 per stratum (still exact per stratum),6 per stratum,False,"meta-estimate=-0.00234, I2=85.2% (k=7 strata)",0.0491534619370521,"each (tercile,year) cell still exactly identified; meta-analysis only tests temporal STABILITY of the pooled estimate, does not add overidentifying restrictions"
+1b. Region-stratified + meta-analysis,tercile x census region (4 strata),6 per stratum,6 per stratum,False,"meta-estimate=-0.00643, I2=95.9% (k=4 strata)",2.612957457737153e-06,same as 1a; region-level heterogeneity test only
+"2. SES-driven lambda, shared threshold",quintile (5),10,8,True,SSE_observed=101.37 vs bootstrap-null mean=2.33 (95th pct=7.01),0.0,overidentified: 2 overidentifying restrictions; parametric-bootstrap goodness-of-fit test of H0 'shared threshold + SES-driven lambda explains the data'

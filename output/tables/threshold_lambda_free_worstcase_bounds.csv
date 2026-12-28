@@ -1,0 +1,4 @@
+worst_min,worst_max,argmax_lambda_i,argmax_lambda_j,argmin_lambda_i,argmin_lambda_j,n_valid_i,n_valid_j,contrast,zero_in_worstcase_range,entirely_negative
+-0.0788047196672822,0.08981655672842037,3.0,200.0,200.0,3.0,16,16,t_mid - t_low,True,False
+-0.0878747482052531,0.08258591878954502,3.0,200.0,200.0,3.0,16,16,t_high - t_low,True,False
+-0.09327207772240365,0.0769714112455574,3.0,200.0,200.0,3.0,16,16,t_high - t_mid,True,False

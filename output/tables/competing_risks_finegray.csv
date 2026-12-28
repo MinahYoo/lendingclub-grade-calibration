@@ -1,0 +1,7 @@
+model,n_subjects,variable,coef_log_subdist_hazard,subdist_hazard_ratio,se_model_based_NOT_clustered,p_value_model_based_NOT_clustered,se_boot,p_value_boot,hr_ci_lo_boot,hr_ci_hi_boot,n_boot_usable
+"Fine-Gray (subdistribution hazard, payoff=competing event)",100000,pct_nonwhite,0.16399603247162908,1.1782096405032734,0.039802404417070704,3.784542715648876e-05,0.03361583802673234,1.0687686011756625e-06,1.0970619263430634,1.2480582326772032,200.0
+"Fine-Gray (subdistribution hazard, payoff=competing event)",100000,fico_avg,-0.0026677482230197747,0.9973358070550393,0.0003499583899208356,2.477622771448377e-14,,,,,
+"Fine-Gray (subdistribution hazard, payoff=competing event)",100000,dti,0.008885219868729791,1.0089248106053814,0.0009728283784548301,6.638789729350378e-20,,,,,
+"Fine-Gray (subdistribution hazard, payoff=competing event)",100000,emp_length_years,-0.007707540180950237,0.9923220867411084,0.002321332436657776,0.0008991797462839965,,,,,
+"Fine-Gray (subdistribution hazard, payoff=competing event)",100000,annual_inc,-6.653108236311228e-07,0.9999993346893977,1.7007611877450773e-07,9.159501166126534e-05,,,,,
+"Fine-Gray (subdistribution hazard, payoff=competing event)",100000,revol_util,-0.0021924442499389827,0.9978099574004734,0.0003828507133697007,1.0244547100873942e-08,,,,,
